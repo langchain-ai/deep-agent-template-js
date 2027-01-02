@@ -13,7 +13,7 @@ overrides:
   minimatch@>=7.0.0 <11.0.1: 11.0.8
   js-yaml@>=4.0.0 <4.3.1: 4.3.1
   postcss@<=8.5.22: 8.5.23
-  tar@<8.0.2: 8.2.1
+  tar@<8.0.2: 8.2.2
   uuid@<11.1.1: 11.1.1
 
 importers:
@@ -1973,8 +1973,8 @@ packages:
     resolution: {integrity: sha512-uxc/zpqFg6x7C8vOE7lh6Lbda8eEL9zmVm/PLeTPBRhh1xCgdWaQ+J1CUieGpIfm2HdtsUpRv+HshiasBMcc6A==}
     engines: {node: '>=6'}
 
-  tar@8.2.1:
-    resolution: {integrity: sha512-UEFA/1FvBZJDftJjqng+aNGmjCOno9kKg2dpKeXDFwn08CwPCfkPOsVj1ChABiMDs/BMPvRMo11KAsKAxh+C5A==}
+  tar@8.2.2:
+    resolution: {integrity: sha512-SD0n5qq4mQyn/g6I2TpxzUPzMiCquZOH2E6dRmJ/E9PfV6XFz9Al2lKnGjFIBEVG69k8xnkBCmw+RmD1y7M90w==}
     engines: {node: '>=22'}
 
   text-hex@1.0.0:
@@ -2617,7 +2617,7 @@ snapshots:
       open: 10.2.0
       package-manager-detector: 1.8.0
       stacktrace-parser: 0.1.11
-      tar: 8.2.1
+      tar: 8.2.2
       winston: 3.19.0
       winston-console-format: 1.0.8
       yaml: 2.9.0
@@ -3926,7 +3926,7 @@ snapshots:
 
   tapable@2.3.3: {}
 
-  tar@8.2.1: {}
+  tar@8.2.2: {}
 
   text-hex@1.0.0: {}
 
